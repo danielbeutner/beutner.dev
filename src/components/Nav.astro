@@ -1,0 +1,26 @@
+---
+const NAV_ITEMS = [
+  { label: 'Home', href: '/' },
+  { label: 'Blog', href: '/blog/' },
+  { label: 'Snippets', href: '/snippets/' },
+] as const;
+
+const pathname = Astro.url.pathname;
+---
+
+<nav role="navigation" tabindex="-1">
+  <ul>
+    {
+      NAV_ITEMS.map(({ label, href }) => {
+        const isCurrent = href === '/' ? pathname === '/' : pathname.startsWith(href);
+        return (
+          <li>
+            <a href={href} aria-current={isCurrent ? 'page' : undefined}>
+              {label}
+            </a>
+          </li>
+        );
+      })
+    }
+  </ul>
+</nav>

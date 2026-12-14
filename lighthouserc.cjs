@@ -1,7 +1,7 @@
 module.exports = {
   ci: {
     collect: {
-      staticDistDir: './dist',
+      staticDistDir: './.cloudflare/output/v1/workers/default/assets',
     },
     assert: {
       assertions: {

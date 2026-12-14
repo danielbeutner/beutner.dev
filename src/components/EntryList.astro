@@ -1,0 +1,26 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { formatDate, isoDate } from '../config';
+
+interface Props {
+  entries: CollectionEntry<'posts' | 'snippets'>[];
+  basePath: '/blog/' | '/snippets/';
+}
+
+const { entries, basePath } = Astro.props;
+const sorted = entries.toSorted((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<ol class="entry-list">
+  {
+    sorted.map((entry) => (
+      <li class="entry-list-item">
+        <h2>
+          <a href={`${basePath}${entry.id}/`}>{entry.data.title}</a>
+        </h2>
+        <time datetime={isoDate(entry.data.pubDate)}>{formatDate(entry.data.pubDate)}</time>
+        {'description' in entry.data && entry.data.description && <p>{entry.data.description}</p>}
+      </li>
+    ))
+  }
+</ol>

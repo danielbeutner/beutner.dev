@@ -33,7 +33,7 @@ const metaDescription = description ?? SITE.description;
 <link
   type="application/rss+xml"
   rel="alternate"
-  href={`${SITE.url}/feed.xml`}
+  href={new URL('/feed.xml', Astro.site)}
   title={SITE.title}
 />
 

@@ -1,5 +1,10 @@
 name: Deploy to cloudflare
-on: [push]
+on:
+  push:
+    branches: [main]
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
 jobs:
   deploy:
     name: Cloudflare deploy
@@ -16,9 +21,11 @@ jobs:
           cache: 'pnpm'
       - name: Install dependencies
         run: pnpm install
+      - name: Test
+        run: pnpm test
       - name: Build
         run: pnpm build
       - name: Publish
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: pnpm wrangler deploy
+        run: pnpm cf deploy --prebuilt
