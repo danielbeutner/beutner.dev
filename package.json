@@ -10,7 +10,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "format": "prettier . --write"
+    "format": "prettier . --write",
+    "test": "vitest run"
   },
   "keywords": [],
   "author": "Daniel Beutner",
@@ -27,6 +28,7 @@
     "postcss-nested": "7.0.2",
     "prettier": "3.9.1",
     "prettier-plugin-astro": "0.14.1",
+    "vitest": "5.1.2",
     "wrangler": "4.105.0"
   }
 }
