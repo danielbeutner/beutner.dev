@@ -1,6 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
-import Snippet from '../../layouts/Snippet.astro';
+import Post from '../../layouts/Post.astro';
 
 export async function getStaticPaths() {
   const snippets = await getCollection('snippets');
@@ -14,6 +14,6 @@ const { snippet } = Astro.props;
 const { Content } = await render(snippet);
 ---
 
-<Snippet title={snippet.data.title} pubDate={snippet.data.pubDate} entryId={snippet.id}>
+<Post title={snippet.data.title} pubDate={snippet.data.pubDate} entryId={snippet.id}>
   <Content />
-</Snippet>
+</Post>

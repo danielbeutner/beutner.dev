@@ -1,5 +1,7 @@
 name: Deploy to cloudflare
-on: [push]
+on:
+  push:
+    branches: [main]
 jobs:
   deploy:
     name: Cloudflare deploy

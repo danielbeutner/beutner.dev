@@ -1,7 +1,6 @@
 export const SITE = {
   title: 'beutner.dev',
   description: 'Personal page of Daniel Beutner',
-  url: 'https://beutner.dev',
   lang: 'en',
   locale: 'en_us',
 } as const;
