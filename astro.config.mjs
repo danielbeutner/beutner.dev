@@ -7,7 +7,8 @@ const SITE_URL = 'https://beutner.dev';
 export default defineConfig({
   site: SITE_URL,
   output: 'static',
-  adapter: cloudflare({ sessionKVBindingName: undefined }),
+  adapter: cloudflare({ imageService: 'passthrough' }),
+  session: false,
   integrations: [sitemap()],
   markdown: {
     shikiConfig: {

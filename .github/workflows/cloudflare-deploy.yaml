@@ -2,6 +2,9 @@ name: Deploy to cloudflare
 on:
   push:
     branches: [main]
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
 jobs:
   deploy:
     name: Cloudflare deploy
