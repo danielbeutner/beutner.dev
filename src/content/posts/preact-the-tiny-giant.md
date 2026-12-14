@@ -143,7 +143,7 @@ Preact's team is currently working on version 11, which adds some necessary feat
 
 Go ahead and give it a try, and let me know what you think!
 
-UPDATE (2024-08-28): There is a release candidate for Preact 11 available. You can check it out on the [Preact release page on GitHub](https://github.com/preactjs/preact/releases).
+UPDATE (2024-08-28): A release candidate for Preact 11 is available — see the [Preact releases on GitHub](https://github.com/preactjs/preact/releases) and look for the latest `v11.0.0-rc.*` entry.
 
 - [Preact docs](https://preactjs.com/guide/v10/getting-started)
 - [Preact Signals docs](https://preactjs.com/guide/v10/signals/)
