@@ -139,7 +139,7 @@ _Now go check your bundle size. I'll wait._
 
 ## Something's in the wood
 
-Preact's team is currently working on version 11, which adds some necessary features and optimisations to keep up with infamous sibling. I am really curious to see how the new version will perform in real world applications, and if it will be able to maintain its philosophy.
+Preact's team is currently working on version 11, which adds some necessary features and optimisations to keep up with its infamous sibling. I am really curious to see how the new version will perform in real-world applications, and if it will be able to maintain its philosophy.
 
 Go ahead and give it a try, and let me know what you think!
 
